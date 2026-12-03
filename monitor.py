@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 
 # ================= CONFIGURACIÓN =================
 TELEGRAM_TOKEN = os.environ["9068470756:AAFYpKlFzZvTLH6rMf2M964IEa-ajUG0oKc"]
-TELEGRAM_CHAT_ID = os.environ["9068470756"]
+TELEGRAM_CHAT_ID = os.environ["6998750482"]
 
 DATOS_USUARIO = {
     "tipo_doc": "NIE",  # "NIE" o "PASAPORTE"
