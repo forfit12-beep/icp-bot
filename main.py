@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Bot de avisos de citas de Extranjeria (ICP) -> Telegram.
-- SOLO detecta disponibilidad. No resuelve CAPTCHA ni reserva citas.
+- SOLO detecta disponibilidad.  resuelve CAPTCHA ni reserva citas.
 - Configuracion desde Telegram: /provincia, /tramite, /activar, /parar, /estado.
 - Config persistida en config.json.
 - SOLO 6 provincias: Navarra, La Rioja, Castellon, Madrid, Barcelona, Valladolid
